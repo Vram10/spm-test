@@ -20,7 +20,7 @@
         "symfony/form": "8.1.*",
         "symfony/framework-bundle": "8.1.*",
         "symfony/http-client": "8.1.*",
-        "symfony/mime": "8.1.*",
+        "symfony/mime": "8.2.*",
         "symfony/runtime": "8.1.*",
         "symfony/security-bundle": "8.1.*",
         "symfony/translation": "8.1.*",
